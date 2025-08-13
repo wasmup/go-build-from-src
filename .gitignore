@@ -30,3 +30,6 @@ go.work.sum
 # Editor/IDE
 # .idea/
 # .vscode/
+go/
+go1.25.0.linux-amd64.tar.gz
+go1.25.0.src.tar.gz
